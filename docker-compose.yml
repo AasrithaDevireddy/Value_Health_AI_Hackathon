@@ -1,0 +1,10 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      SQLITE_PATH: /app/runtime/expense_checker.db
+      APP_VERSION: 1.0.0
+    volumes:
+      - ./runtime:/app/runtime

@@ -1,0 +1,301 @@
+claim_id,decision,rule_id,reason
+CLM-00701,REJECT,R1,"Combined daily meal total is INR 812.21, above the INR 800 cap."
+CLM-00702,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00703,APPROVE,R3,Nightly rate INR 955.03 is within the cap or prior approval is recorded.
+CLM-00704,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00705,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00706,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00707,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00708,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-00709,APPROVE,R1,"Combined daily meal total is INR 286.81, within the INR 800 cap."
+CLM-00710,NEEDS_INFO,R2,Cab time is missing and airport transfer is not documented.
+CLM-00711,APPROVE,R3,Nightly rate INR 3193.52 is within the cap or prior approval is recorded.
+CLM-00712,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00713,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00714,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00715,NEEDS_INFO,R3,"Nightly rate INR 6469.03 exceeds INR 4,000; documented prior approval is required."
+CLM-00716,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00717,APPROVE,R1,"Combined daily meal total is INR 390.43, within the INR 800 cap."
+CLM-00718,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00719,NEEDS_INFO,R3,"Nightly rate INR 4429.18 exceeds INR 4,000; documented prior approval is required."
+CLM-00720,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00721,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00722,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00723,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00724,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00725,REJECT,R1,"Combined daily meal total is INR 1110.42, above the INR 800 cap."
+CLM-00726,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00727,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00728,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00729,REJECT,R1,"Combined daily meal total is INR 1148.06, above the INR 800 cap."
+CLM-00730,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00731,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00732,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00733,APPROVE,R1,"Combined daily meal total is INR 563.94, within the INR 800 cap."
+CLM-00734,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00735,NEEDS_INFO,R3,"Nightly rate INR 5202.70 exceeds INR 4,000; documented prior approval is required."
+CLM-00736,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00737,REJECT,R1,"Combined daily meal total is INR 871.44, above the INR 800 cap."
+CLM-00738,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00739,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00740,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00741,APPROVE,R1,"Combined daily meal total is INR 504.18, within the INR 800 cap."
+CLM-00742,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-00743,NEEDS_INFO,R3,"Nightly rate INR 4344.66 exceeds INR 4,000; documented prior approval is required."
+CLM-00744,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00745,APPROVE,R1,"Combined daily meal total is INR 729.55, within the INR 800 cap."
+CLM-00746,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00747,APPROVE,R3,Nightly rate INR 612.26 is within the cap or prior approval is recorded.
+CLM-00748,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00749,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00750,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00751,NEEDS_INFO,R3,"Nightly rate INR 8380.38 exceeds INR 4,000; documented prior approval is required."
+CLM-00752,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00753,APPROVE,R1,"Combined daily meal total is INR 324.73, within the INR 800 cap."
+CLM-00754,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00755,NEEDS_INFO,R3,"Nightly rate INR 4492.43 exceeds INR 4,000; documented prior approval is required."
+CLM-00756,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00757,REJECT,R1,"Combined daily meal total is INR 852.25, above the INR 800 cap."
+CLM-00758,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00759,NEEDS_INFO,R3,"Nightly rate INR 7863.99 exceeds INR 4,000; documented prior approval is required."
+CLM-00760,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00761,APPROVE,R1,"Combined daily meal total is INR 518.77, within the INR 800 cap."
+CLM-00762,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00763,APPROVE,R3,Nightly rate INR 1432.65 is within the cap or prior approval is recorded.
+CLM-00764,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00765,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00766,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00767,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-00768,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00769,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00770,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00771,APPROVE,R3,Nightly rate INR 3805.60 is within the cap or prior approval is recorded.
+CLM-00772,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00773,REJECT,R1,"Combined daily meal total is INR 1114.04, above the INR 800 cap."
+CLM-00774,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00775,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00776,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00777,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00778,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00779,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00780,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00781,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00782,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00783,APPROVE,R3,Nightly rate INR 1052.57 is within the cap or prior approval is recorded.
+CLM-00784,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00785,REJECT,R1,"Combined daily meal total is INR 877.78, above the INR 800 cap."
+CLM-00786,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00787,NEEDS_INFO,R3,"Nightly rate INR 5385.21 exceeds INR 4,000; documented prior approval is required."
+CLM-00788,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00789,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00790,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00791,APPROVE,R3,Nightly rate INR 968.87 is within the cap or prior approval is recorded.
+CLM-00792,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00793,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00794,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00795,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-00796,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00797,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00798,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00799,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00800,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00801,APPROVE,R1,"Combined daily meal total is INR 788.44, within the INR 800 cap."
+CLM-00802,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00803,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00804,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00805,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00806,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00807,NEEDS_INFO,R3,"Nightly rate INR 15403.08 exceeds INR 4,000; documented prior approval is required."
+CLM-00808,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00809,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00810,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00811,APPROVE,R3,Nightly rate INR 1529.66 is within the cap or prior approval is recorded.
+CLM-00812,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00813,APPROVE,R1,"Combined daily meal total is INR 266.75, within the INR 800 cap."
+CLM-00814,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00815,NEEDS_INFO,R3,"Nightly rate INR 6011.38 exceeds INR 4,000; documented prior approval is required."
+CLM-00816,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00817,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00818,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00819,APPROVE,R3,Nightly rate INR 6559.27 is within the cap or prior approval is recorded.
+CLM-00820,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00821,APPROVE,R1,"Combined daily meal total is INR 677.34, within the INR 800 cap."
+CLM-00822,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00823,APPROVE,R3,Nightly rate INR 1679.85 is within the cap or prior approval is recorded.
+CLM-00824,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00825,REJECT,R1,"Combined daily meal total is INR 1068.66, above the INR 800 cap."
+CLM-00826,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-00827,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00828,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00829,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00830,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00831,NEEDS_INFO,R3,"Nightly rate INR 6694.51 exceeds INR 4,000; documented prior approval is required."
+CLM-00832,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00833,APPROVE,R1,"Combined daily meal total is INR 297.71, within the INR 800 cap."
+CLM-00834,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00835,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00836,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00837,REJECT,R1,"Combined daily meal total is INR 1142.16, above the INR 800 cap."
+CLM-00838,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00839,NEEDS_INFO,R3,"Nightly rate INR 8300.39 exceeds INR 4,000; documented prior approval is required."
+CLM-00840,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00841,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00842,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00843,NEEDS_INFO,R3,"Nightly rate INR 16890.25 exceeds INR 4,000; documented prior approval is required."
+CLM-00844,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00845,REJECT,R1,"Combined daily meal total is INR 877.41, above the INR 800 cap."
+CLM-00846,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00847,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00848,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-00849,REJECT,R1,"Combined daily meal total is INR 1074.56, above the INR 800 cap."
+CLM-00850,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00851,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00852,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00853,APPROVE,R1,"Combined daily meal total is INR 660.57, within the INR 800 cap."
+CLM-00854,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00855,APPROVE,R3,Nightly rate INR 17116.15 is within the cap or prior approval is recorded.
+CLM-00856,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00857,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00858,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00859,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00860,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00861,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00862,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00863,NEEDS_INFO,R3,"Nightly rate INR 16589.34 exceeds INR 4,000; documented prior approval is required."
+CLM-00864,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00865,APPROVE,R1,"Combined daily meal total is INR 662.02, within the INR 800 cap."
+CLM-00866,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00867,NEEDS_INFO,R3,"Nightly rate INR 16750.76 exceeds INR 4,000; documented prior approval is required."
+CLM-00868,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00869,APPROVE,R1,"Combined daily meal total is INR 407.94, within the INR 800 cap."
+CLM-00870,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00871,APPROVE,R3,Nightly rate INR 2880.90 is within the cap or prior approval is recorded.
+CLM-00872,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00873,APPROVE,R1,"Combined daily meal total is INR 601.07, within the INR 800 cap."
+CLM-00874,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00875,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00876,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00877,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00878,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00879,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00880,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00881,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00882,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00883,APPROVE,R3,Nightly rate INR 1044.95 is within the cap or prior approval is recorded.
+CLM-00884,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00885,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-00886,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00887,NEEDS_INFO,R3,"Nightly rate INR 6250.31 exceeds INR 4,000; documented prior approval is required."
+CLM-00888,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00889,REJECT,R1,"Combined daily meal total is INR 997.12, above the INR 800 cap."
+CLM-00890,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00891,APPROVE,R3,Nightly rate INR 2810.91 is within the cap or prior approval is recorded.
+CLM-00892,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00893,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00894,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00895,APPROVE,R3,Nightly rate INR 3692.50 is within the cap or prior approval is recorded.
+CLM-00896,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00897,APPROVE,R1,"Combined daily meal total is INR 310.08, within the INR 800 cap."
+CLM-00898,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00899,NEEDS_INFO,R3,"Nightly rate INR 8669.26 exceeds INR 4,000; documented prior approval is required."
+CLM-00900,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00901,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-00902,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00903,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00904,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00905,REJECT,R1,"Combined daily meal total is INR 1134.57, above the INR 800 cap."
+CLM-00906,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00907,APPROVE,R3,Nightly rate INR 1304.42 is within the cap or prior approval is recorded.
+CLM-00908,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00909,APPROVE,R1,"Combined daily meal total is INR 412.88, within the INR 800 cap."
+CLM-00910,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00911,APPROVE,R3,Nightly rate INR 1579.08 is within the cap or prior approval is recorded.
+CLM-00912,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00913,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00914,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00915,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00916,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00917,REJECT,R1,"Combined daily meal total is INR 1052.94, above the INR 800 cap."
+CLM-00918,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00919,NEEDS_INFO,R3,"Nightly rate INR 10709.46 exceeds INR 4,000; documented prior approval is required."
+CLM-00920,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00921,APPROVE,R1,"Combined daily meal total is INR 780.07, within the INR 800 cap."
+CLM-00922,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00923,NEEDS_INFO,R3,"Nightly rate INR 5370.18 exceeds INR 4,000; documented prior approval is required."
+CLM-00924,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00925,REJECT,R1,"Combined daily meal total is INR 1123.98, above the INR 800 cap."
+CLM-00926,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00927,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00928,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00929,REJECT,R1,"Combined daily meal total is INR 1124.49, above the INR 800 cap."
+CLM-00930,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00931,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00932,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00933,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00934,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00935,NEEDS_INFO,R3,"Nightly rate INR 5956.93 exceeds INR 4,000; documented prior approval is required."
+CLM-00936,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00937,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00938,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00939,APPROVE,R3,Nightly rate INR 2738.47 is within the cap or prior approval is recorded.
+CLM-00940,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00941,APPROVE,R1,"Combined daily meal total is INR 554.66, within the INR 800 cap."
+CLM-00942,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00943,NEEDS_INFO,R3,"Nightly rate INR 13557.02 exceeds INR 4,000; documented prior approval is required."
+CLM-00944,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-00945,APPROVE,R1,"Combined daily meal total is INR 769.62, within the INR 800 cap."
+CLM-00946,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00947,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00948,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00949,REJECT,R1,"Combined daily meal total is INR 940.75, above the INR 800 cap."
+CLM-00950,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00951,APPROVE,R3,Nightly rate INR 3592.66 is within the cap or prior approval is recorded.
+CLM-00952,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00953,REJECT,R1,"Combined daily meal total is INR 922.02, above the INR 800 cap."
+CLM-00954,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-00955,NEEDS_INFO,R3,"Nightly rate INR 8367.13 exceeds INR 4,000; documented prior approval is required."
+CLM-00956,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00957,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00958,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00959,NEEDS_INFO,R3,"Nightly rate INR 11137.52 exceeds INR 4,000; documented prior approval is required."
+CLM-00960,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00961,REJECT,R1,"Combined daily meal total is INR 1102.27, above the INR 800 cap."
+CLM-00962,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00963,APPROVE,R3,Nightly rate INR 3694.52 is within the cap or prior approval is recorded.
+CLM-00964,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00965,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00966,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00967,APPROVE,R3,Nightly rate INR 2885.01 is within the cap or prior approval is recorded.
+CLM-00968,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00969,APPROVE,R1,"Combined daily meal total is INR 704.14, within the INR 800 cap."
+CLM-00970,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00971,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00972,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00973,APPROVE,R1,"Combined daily meal total is INR 515.26, within the INR 800 cap."
+CLM-00974,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00975,APPROVE,R3,Nightly rate INR 3381.31 is within the cap or prior approval is recorded.
+CLM-00976,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-00977,APPROVE,R1,"Combined daily meal total is INR 519.77, within the INR 800 cap."
+CLM-00978,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00979,APPROVE,R3,Nightly rate INR 655.63 is within the cap or prior approval is recorded.
+CLM-00980,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00981,REJECT,R1,"Combined daily meal total is INR 1124.66, above the INR 800 cap."
+CLM-00982,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00983,APPROVE,R3,Nightly rate INR 954.07 is within the cap or prior approval is recorded.
+CLM-00984,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00985,REJECT,R1,"Combined daily meal total is INR 986.63, above the INR 800 cap."
+CLM-00986,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00987,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-00988,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00989,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00990,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-00991,NEEDS_INFO,R3,"Nightly rate INR 16456.47 exceeds INR 4,000; documented prior approval is required."
+CLM-00992,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-00993,APPROVE,R1,"Combined daily meal total is INR 328.70, within the INR 800 cap."
+CLM-00994,NEEDS_INFO,R2,Cab time is missing and airport transfer is not documented.
+CLM-00995,APPROVE,R3,Nightly rate INR 2359.59 is within the cap or prior approval is recorded.
+CLM-00996,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-00997,APPROVE,R1,"Combined daily meal total is INR 597.41, within the INR 800 cap."
+CLM-00998,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-00999,APPROVE,R3,Nightly rate INR 3772.48 is within the cap or prior approval is recorded.
+CLM-01000,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
