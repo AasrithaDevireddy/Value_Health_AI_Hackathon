@@ -47,3 +47,6 @@ class DecisionOutput(BaseModel):
     retrieved_policy: list[str]
     daily_meal_total: Optional[float] = None
     duplicate: bool = False
+    semantic_policy: list[dict] = Field(default_factory=list)
+    ai_assessment: Optional[dict] = None
+
