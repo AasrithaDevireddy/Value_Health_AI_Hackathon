@@ -19,7 +19,35 @@ ClaimWise is an expense-claim review prototype that extracts information from re
 
 ## 2. Quick start
 
-### Option A — PostgreSQL with Docker Compose
+### Option A — Local SQLite setup (Windows PowerShell)
+
+Prerequisites: Python version compatible with the pinned dependencies.
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+python scripts/generate_data.py --claims 2500 --history 250000
+python scripts/load_data.py
+python scripts/evaluate.py
+python scripts/predict_test.py
+python scripts/validate_submission.py
+```
+
+Start the application:
+
+```powershell
+uvicorn app.main:app --reload
+```
+
+Open http://127.0.0.1:8000/ for the dashboard and http://127.0.0.1:8000/docs for the API explorer.
+
+For macOS/Linux, activate the environment with:
+
+```bash
+source .venv/bin/activate
+```
+### Option B — PostgreSQL with Docker Compose
 
 Prerequisites: Docker Engine or Docker Desktop with Docker Compose.
 
@@ -67,35 +95,6 @@ Prerequisites: Docker Engine or Docker Desktop with Docker Compose.
 
    - Dashboard: http://localhost:8000/
    - API documentation: http://localhost:8000/docs
-
-### Option B — Local SQLite setup (Windows PowerShell)
-
-Prerequisites: Python version compatible with the pinned dependencies.
-
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python scripts/generate_data.py --claims 2500 --history 250000
-python scripts/load_data.py
-python scripts/evaluate.py
-python scripts/predict_test.py
-python scripts/validate_submission.py
-```
-
-Start the application:
-
-```powershell
-uvicorn app.main:app --reload
-```
-
-Open http://127.0.0.1:8000/ for the dashboard and http://127.0.0.1:8000/docs for the API explorer.
-
-For macOS/Linux, activate the environment with:
-
-```bash
-source .venv/bin/activate
-```
 
 ## 3. Synthetic data and leakage controls
 
