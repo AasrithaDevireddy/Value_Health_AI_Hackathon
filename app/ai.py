@@ -18,6 +18,8 @@ POLICY_CHUNKS = [
     {"id":"R5","title":"Receipt evidence requirements","text":"Missing vendor, bill number, amount, expense date, or an unclear receipt total requires more information. Invalid or unreadable evidence must not be approved."},
     {"id":"R6","title":"Duplicate invoice prevention","text":"The same vendor, bill number, expense date and amount may be reimbursed only once. Duplicate claims are rejected."},
     {"id":"R7","title":"Business purpose","text":"Every expense must have a stated business trip purpose. A missing business purpose requires more information."},
+    {"id":"R8","title":"Weekend manager note","text":"Weekend expenses on Saturday or Sunday require a manager note explaining business necessity. Missing notes require more information."},
+    {"id":"R9","title":"International travel approval","text":"International business travel expenses require documented prior approval. Missing approval requires more information."},
 ]
 
 _MODEL_NAME = os.getenv("RAG_EMBEDDING_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
@@ -96,7 +98,7 @@ def assess_with_llm(claim: dict, retrieved: list[dict], deterministic_decision: 
     client = _llm_client()
     model = _llm_model()
     policy_context = "\n".join(
-        f"{p['id']} — {p['title']}: {p['text']}" for p in retrieved
+        f"{p['id']} — {p.get('title', p['id'])}: {p['text']}" for p in retrieved
     )
     safe_claim = {k: claim.get(k) for k in (
         "category", "vendor", "bill_number", "amount", "expense_date",
@@ -129,8 +131,8 @@ DETERMINISTIC ENGINE RESULT:
     try:
         cleaned = content.strip()
         if cleaned.startswith("```"):
-            cleaned = re.sub(r"^```(?:json)?\\s*|\\s*```$", "", cleaned, flags=re.I)
-        match = re.search(r"\\{.*\\}", cleaned, flags=re.S)
+            cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.I)
+        match = re.search(r"\{.*\}", cleaned, flags=re.S)
         parsed = json.loads(match.group(0) if match else cleaned)
     except Exception:
         parsed = {"explanation": content, "advisory_decision": None, "cited_rules": [], "missing_information": []}
@@ -153,20 +155,13 @@ DETERMINISTIC ENGINE RESULT:
 def ask_policy(question: str) -> dict:
     retrieved = retrieve_policy_semantic(question, top_k=3)
     if not llm_enabled():
-        return {
-            "answer": "Semantic retrieval found these relevant policy passages. Configure OPENAI_API_KEY to generate a grounded natural-language answer.",
-            "retrieved": retrieved,
-            "llm_enabled": False,
-        }
-    from openai import OpenAI
-    client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
-    context = "\n".join(f"{p['id']}: {p['text']}" for p in retrieved)
-    response = client.chat.completions.create(
-        model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
-        temperature=0,
+        return {"answer":"Semantic retrieval found these relevant policy passages. Configure OPENROUTER_API_KEY or OPENAI_API_KEY to generate a grounded natural-language answer.","retrieved":retrieved,"llm_enabled":False}
+    client=_llm_client()
+    context="\\n".join(f"{p['id']}: {p['text']}" for p in retrieved)
+    response=client.chat.completions.create(
+        model=_llm_model(), temperature=0,
         messages=[
-            {"role":"system","content":"Answer only from the supplied expense reimbursement policy passages. If the passages do not answer, say so. Cite rule IDs."},
-            {"role":"user","content":f"Policy passages:\n{context}\n\nQuestion: {question}"},
-        ],
-    )
-    return {"answer": response.choices[0].message.content or "", "retrieved": retrieved, "llm_enabled": True}
+            {"role":"system","content":"Answer only from supplied policy passages. If they do not answer, say so. Cite rule IDs."},
+            {"role":"user","content":f"Policy passages:\\n{context}\\n\\nQuestion: {question}"}
+        ])
+    return {"answer":response.choices[0].message.content or "", "retrieved":retrieved, "llm_enabled":True}

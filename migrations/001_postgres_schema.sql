@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS claims(claim_id TEXT PRIMARY KEY,employee_id TEXT NOT NULL,expense_date DATE NOT NULL,category TEXT NOT NULL CHECK(category IN ('MEAL','CAB','HOTEL','TRAIN')),vendor TEXT,bill_number TEXT,amount DOUBLE PRECISION CHECK(amount IS NULL OR amount>0),gst_number TEXT,trip_purpose TEXT,payload_json JSONB NOT NULL,created_at TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS decisions(id BIGSERIAL PRIMARY KEY,claim_id TEXT NOT NULL REFERENCES claims(claim_id),decision TEXT NOT NULL CHECK(decision IN ('APPROVE','REJECT','NEEDS_INFO')),rule_id TEXT NOT NULL,reason TEXT NOT NULL,confidence DOUBLE PRECISION NOT NULL,created_at TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS audit_log(id BIGSERIAL PRIMARY KEY,claim_id TEXT NOT NULL,event TEXT NOT NULL,details_json JSONB NOT NULL,created_at TIMESTAMPTZ DEFAULT CURRENT_TIMESTAMP);
+CREATE TABLE IF NOT EXISTS claims_history(id BIGINT PRIMARY KEY,employee_id TEXT NOT NULL,expense_date DATE NOT NULL,vendor TEXT NOT NULL,bill_number TEXT NOT NULL,amount DOUBLE PRECISION NOT NULL CHECK(amount>0),category TEXT NOT NULL CHECK(category IN ('MEAL','CAB','HOTEL','TRAIN')));
+CREATE INDEX IF NOT EXISTS idx_claims_employee_date ON claims(employee_id,expense_date);
+CREATE INDEX IF NOT EXISTS idx_decisions_claim ON decisions(claim_id,created_at);

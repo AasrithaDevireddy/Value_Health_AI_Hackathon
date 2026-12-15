@@ -1,0 +1,32 @@
+{
+  "evaluation_split": "development",
+  "rows": 1750,
+  "error_count": 0,
+  "decision_accuracy": 1.0,
+  "majority_class_baseline": "NEEDS_INFO",
+  "baseline_accuracy": 0.5863,
+  "accuracy_lift_vs_baseline": 0.4137,
+  "macro_f1": 1.0,
+  "per_class": {
+    "APPROVE": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 517
+    },
+    "REJECT": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 207
+    },
+    "NEEDS_INFO": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 1026
+    }
+  },
+  "decision_and_rule_accuracy": 1.0,
+  "limitations": "Synthetic rule-oracle labels are derived from the same documented policy logic. Metrics measure implementation consistency, not independent real-world model performance."
+}

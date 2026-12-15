@@ -1,0 +1,7 @@
+{
+  "seed": 20261214,
+  "dev_rows": 1750,
+  "test_rows": 750,
+  "claims_test_sha256": "d3574ac40921dac55649b2f9984e1384d950ff19e3582598d00a9d081da166c6",
+  "test_labels_private_local_only": true
+}

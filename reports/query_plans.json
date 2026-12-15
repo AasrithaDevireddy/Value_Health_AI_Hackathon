@@ -1,0 +1,40 @@
+{
+  "database": "sqlite",
+  "history_indexes_before": {
+    "employee_date": [
+      {
+        "id": 2,
+        "parent": 0,
+        "notused": 0,
+        "detail": "SCAN claims_history"
+      }
+    ],
+    "duplicate": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 0,
+        "detail": "SCAN claims_history"
+      }
+    ]
+  },
+  "history_indexes_after": {
+    "employee_date": [
+      {
+        "id": 3,
+        "parent": 0,
+        "notused": 0,
+        "detail": "SEARCH claims_history USING INDEX idx_history_employee_date (employee_id=? AND expense_date>? AND expense_date<?)"
+      }
+    ],
+    "duplicate": [
+      {
+        "id": 4,
+        "parent": 0,
+        "notused": 0,
+        "detail": "SEARCH claims_history USING INDEX uq_history_duplicate (<expr>=? AND bill_number=? AND expense_date=? AND amount=?)"
+      }
+    ]
+  },
+  "note": "Plans are measured on the database configured for this run. Inspect the actual plan nodes; the optimizer may choose a sequential scan when selective indexes are not beneficial."
+}

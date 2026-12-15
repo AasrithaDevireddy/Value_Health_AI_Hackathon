@@ -1,301 +1,751 @@
 claim_id,decision,rule_id,reason
-CLM-00701,REJECT,R1,"Combined daily meal total is INR 812.21, above the INR 800 cap."
-CLM-00702,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00703,APPROVE,R3,Nightly rate INR 955.03 is within the cap or prior approval is recorded.
-CLM-00704,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00705,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00706,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00707,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00708,NEEDS_INFO,R5,Missing required receipt fields: amount.
-CLM-00709,APPROVE,R1,"Combined daily meal total is INR 286.81, within the INR 800 cap."
-CLM-00710,NEEDS_INFO,R2,Cab time is missing and airport transfer is not documented.
-CLM-00711,APPROVE,R3,Nightly rate INR 3193.52 is within the cap or prior approval is recorded.
-CLM-00712,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00713,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00714,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00715,NEEDS_INFO,R3,"Nightly rate INR 6469.03 exceeds INR 4,000; documented prior approval is required."
-CLM-00716,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00717,APPROVE,R1,"Combined daily meal total is INR 390.43, within the INR 800 cap."
-CLM-00718,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00719,NEEDS_INFO,R3,"Nightly rate INR 4429.18 exceeds INR 4,000; documented prior approval is required."
-CLM-00720,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00721,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00722,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00723,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00724,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00725,REJECT,R1,"Combined daily meal total is INR 1110.42, above the INR 800 cap."
-CLM-00726,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00727,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00728,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00729,REJECT,R1,"Combined daily meal total is INR 1148.06, above the INR 800 cap."
-CLM-00730,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00731,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00732,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00733,APPROVE,R1,"Combined daily meal total is INR 563.94, within the INR 800 cap."
-CLM-00734,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00735,NEEDS_INFO,R3,"Nightly rate INR 5202.70 exceeds INR 4,000; documented prior approval is required."
-CLM-00736,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00737,REJECT,R1,"Combined daily meal total is INR 871.44, above the INR 800 cap."
-CLM-00738,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00739,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00740,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00741,APPROVE,R1,"Combined daily meal total is INR 504.18, within the INR 800 cap."
-CLM-00742,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
-CLM-00743,NEEDS_INFO,R3,"Nightly rate INR 4344.66 exceeds INR 4,000; documented prior approval is required."
-CLM-00744,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00745,APPROVE,R1,"Combined daily meal total is INR 729.55, within the INR 800 cap."
-CLM-00746,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00747,APPROVE,R3,Nightly rate INR 612.26 is within the cap or prior approval is recorded.
-CLM-00748,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00749,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00750,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00751,NEEDS_INFO,R3,"Nightly rate INR 8380.38 exceeds INR 4,000; documented prior approval is required."
-CLM-00752,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00753,APPROVE,R1,"Combined daily meal total is INR 324.73, within the INR 800 cap."
-CLM-00754,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00755,NEEDS_INFO,R3,"Nightly rate INR 4492.43 exceeds INR 4,000; documented prior approval is required."
-CLM-00756,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00757,REJECT,R1,"Combined daily meal total is INR 852.25, above the INR 800 cap."
-CLM-00758,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00759,NEEDS_INFO,R3,"Nightly rate INR 7863.99 exceeds INR 4,000; documented prior approval is required."
-CLM-00760,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00761,APPROVE,R1,"Combined daily meal total is INR 518.77, within the INR 800 cap."
-CLM-00762,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00763,APPROVE,R3,Nightly rate INR 1432.65 is within the cap or prior approval is recorded.
-CLM-00764,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00765,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00766,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00767,NEEDS_INFO,R5,Missing required receipt fields: amount.
-CLM-00768,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00769,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00770,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00771,APPROVE,R3,Nightly rate INR 3805.60 is within the cap or prior approval is recorded.
-CLM-00772,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00773,REJECT,R1,"Combined daily meal total is INR 1114.04, above the INR 800 cap."
-CLM-00774,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00775,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00776,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00777,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00778,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00779,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00780,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00781,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00782,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00783,APPROVE,R3,Nightly rate INR 1052.57 is within the cap or prior approval is recorded.
-CLM-00784,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00785,REJECT,R1,"Combined daily meal total is INR 877.78, above the INR 800 cap."
-CLM-00786,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00787,NEEDS_INFO,R3,"Nightly rate INR 5385.21 exceeds INR 4,000; documented prior approval is required."
-CLM-00788,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00789,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00790,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00791,APPROVE,R3,Nightly rate INR 968.87 is within the cap or prior approval is recorded.
-CLM-00792,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00793,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00794,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00795,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
-CLM-00796,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00797,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00798,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00799,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00800,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00801,APPROVE,R1,"Combined daily meal total is INR 788.44, within the INR 800 cap."
-CLM-00802,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00803,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00804,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00805,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00806,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00807,NEEDS_INFO,R3,"Nightly rate INR 15403.08 exceeds INR 4,000; documented prior approval is required."
-CLM-00808,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00809,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00810,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00811,APPROVE,R3,Nightly rate INR 1529.66 is within the cap or prior approval is recorded.
-CLM-00812,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00813,APPROVE,R1,"Combined daily meal total is INR 266.75, within the INR 800 cap."
-CLM-00814,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00815,NEEDS_INFO,R3,"Nightly rate INR 6011.38 exceeds INR 4,000; documented prior approval is required."
-CLM-00816,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00817,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00818,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00819,APPROVE,R3,Nightly rate INR 6559.27 is within the cap or prior approval is recorded.
-CLM-00820,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00821,APPROVE,R1,"Combined daily meal total is INR 677.34, within the INR 800 cap."
-CLM-00822,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00823,APPROVE,R3,Nightly rate INR 1679.85 is within the cap or prior approval is recorded.
-CLM-00824,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00825,REJECT,R1,"Combined daily meal total is INR 1068.66, above the INR 800 cap."
-CLM-00826,NEEDS_INFO,R5,Missing required receipt fields: amount.
-CLM-00827,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00828,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00829,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00830,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00831,NEEDS_INFO,R3,"Nightly rate INR 6694.51 exceeds INR 4,000; documented prior approval is required."
-CLM-00832,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00833,APPROVE,R1,"Combined daily meal total is INR 297.71, within the INR 800 cap."
-CLM-00834,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00835,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00836,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00837,REJECT,R1,"Combined daily meal total is INR 1142.16, above the INR 800 cap."
-CLM-00838,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00839,NEEDS_INFO,R3,"Nightly rate INR 8300.39 exceeds INR 4,000; documented prior approval is required."
-CLM-00840,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00841,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00842,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00843,NEEDS_INFO,R3,"Nightly rate INR 16890.25 exceeds INR 4,000; documented prior approval is required."
-CLM-00844,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00845,REJECT,R1,"Combined daily meal total is INR 877.41, above the INR 800 cap."
-CLM-00846,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00847,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00848,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
-CLM-00849,REJECT,R1,"Combined daily meal total is INR 1074.56, above the INR 800 cap."
-CLM-00850,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00851,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00852,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00853,APPROVE,R1,"Combined daily meal total is INR 660.57, within the INR 800 cap."
-CLM-00854,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00855,APPROVE,R3,Nightly rate INR 17116.15 is within the cap or prior approval is recorded.
-CLM-00856,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00857,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00858,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00859,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00860,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00861,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00862,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00863,NEEDS_INFO,R3,"Nightly rate INR 16589.34 exceeds INR 4,000; documented prior approval is required."
-CLM-00864,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00865,APPROVE,R1,"Combined daily meal total is INR 662.02, within the INR 800 cap."
-CLM-00866,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00867,NEEDS_INFO,R3,"Nightly rate INR 16750.76 exceeds INR 4,000; documented prior approval is required."
-CLM-00868,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00869,APPROVE,R1,"Combined daily meal total is INR 407.94, within the INR 800 cap."
-CLM-00870,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00871,APPROVE,R3,Nightly rate INR 2880.90 is within the cap or prior approval is recorded.
-CLM-00872,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00873,APPROVE,R1,"Combined daily meal total is INR 601.07, within the INR 800 cap."
-CLM-00874,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00875,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00876,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00877,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00878,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00879,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00880,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00881,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00882,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00883,APPROVE,R3,Nightly rate INR 1044.95 is within the cap or prior approval is recorded.
-CLM-00884,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00885,NEEDS_INFO,R5,Missing required receipt fields: amount.
-CLM-00886,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00887,NEEDS_INFO,R3,"Nightly rate INR 6250.31 exceeds INR 4,000; documented prior approval is required."
-CLM-00888,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00889,REJECT,R1,"Combined daily meal total is INR 997.12, above the INR 800 cap."
-CLM-00890,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00891,APPROVE,R3,Nightly rate INR 2810.91 is within the cap or prior approval is recorded.
-CLM-00892,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00893,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00894,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00895,APPROVE,R3,Nightly rate INR 3692.50 is within the cap or prior approval is recorded.
-CLM-00896,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00897,APPROVE,R1,"Combined daily meal total is INR 310.08, within the INR 800 cap."
-CLM-00898,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00899,NEEDS_INFO,R3,"Nightly rate INR 8669.26 exceeds INR 4,000; documented prior approval is required."
-CLM-00900,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00901,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
-CLM-00902,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00903,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00904,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00905,REJECT,R1,"Combined daily meal total is INR 1134.57, above the INR 800 cap."
-CLM-00906,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00907,APPROVE,R3,Nightly rate INR 1304.42 is within the cap or prior approval is recorded.
-CLM-00908,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00909,APPROVE,R1,"Combined daily meal total is INR 412.88, within the INR 800 cap."
-CLM-00910,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00911,APPROVE,R3,Nightly rate INR 1579.08 is within the cap or prior approval is recorded.
-CLM-00912,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00913,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00914,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00915,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00916,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00917,REJECT,R1,"Combined daily meal total is INR 1052.94, above the INR 800 cap."
-CLM-00918,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00919,NEEDS_INFO,R3,"Nightly rate INR 10709.46 exceeds INR 4,000; documented prior approval is required."
-CLM-00920,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00921,APPROVE,R1,"Combined daily meal total is INR 780.07, within the INR 800 cap."
-CLM-00922,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00923,NEEDS_INFO,R3,"Nightly rate INR 5370.18 exceeds INR 4,000; documented prior approval is required."
-CLM-00924,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00925,REJECT,R1,"Combined daily meal total is INR 1123.98, above the INR 800 cap."
-CLM-00926,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00927,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00928,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00929,REJECT,R1,"Combined daily meal total is INR 1124.49, above the INR 800 cap."
-CLM-00930,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00931,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00932,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00933,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00934,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00935,NEEDS_INFO,R3,"Nightly rate INR 5956.93 exceeds INR 4,000; documented prior approval is required."
-CLM-00936,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00937,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00938,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00939,APPROVE,R3,Nightly rate INR 2738.47 is within the cap or prior approval is recorded.
-CLM-00940,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00941,APPROVE,R1,"Combined daily meal total is INR 554.66, within the INR 800 cap."
-CLM-00942,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00943,NEEDS_INFO,R3,"Nightly rate INR 13557.02 exceeds INR 4,000; documented prior approval is required."
-CLM-00944,NEEDS_INFO,R5,Missing required receipt fields: amount.
-CLM-00945,APPROVE,R1,"Combined daily meal total is INR 769.62, within the INR 800 cap."
-CLM-00946,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00947,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00948,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00949,REJECT,R1,"Combined daily meal total is INR 940.75, above the INR 800 cap."
-CLM-00950,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00951,APPROVE,R3,Nightly rate INR 3592.66 is within the cap or prior approval is recorded.
-CLM-00952,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00953,REJECT,R1,"Combined daily meal total is INR 922.02, above the INR 800 cap."
-CLM-00954,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
-CLM-00955,NEEDS_INFO,R3,"Nightly rate INR 8367.13 exceeds INR 4,000; documented prior approval is required."
-CLM-00956,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00957,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00958,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00959,NEEDS_INFO,R3,"Nightly rate INR 11137.52 exceeds INR 4,000; documented prior approval is required."
-CLM-00960,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00961,REJECT,R1,"Combined daily meal total is INR 1102.27, above the INR 800 cap."
-CLM-00962,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00963,APPROVE,R3,Nightly rate INR 3694.52 is within the cap or prior approval is recorded.
-CLM-00964,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00965,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00966,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00967,APPROVE,R3,Nightly rate INR 2885.01 is within the cap or prior approval is recorded.
-CLM-00968,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00969,APPROVE,R1,"Combined daily meal total is INR 704.14, within the INR 800 cap."
-CLM-00970,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00971,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00972,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00973,APPROVE,R1,"Combined daily meal total is INR 515.26, within the INR 800 cap."
-CLM-00974,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00975,APPROVE,R3,Nightly rate INR 3381.31 is within the cap or prior approval is recorded.
-CLM-00976,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
-CLM-00977,APPROVE,R1,"Combined daily meal total is INR 519.77, within the INR 800 cap."
-CLM-00978,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00979,APPROVE,R3,Nightly rate INR 655.63 is within the cap or prior approval is recorded.
-CLM-00980,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00981,REJECT,R1,"Combined daily meal total is INR 1124.66, above the INR 800 cap."
-CLM-00982,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00983,APPROVE,R3,Nightly rate INR 954.07 is within the cap or prior approval is recorded.
-CLM-00984,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00985,REJECT,R1,"Combined daily meal total is INR 986.63, above the INR 800 cap."
-CLM-00986,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00987,NEEDS_INFO,R5,Missing required receipt fields: vendor.
-CLM-00988,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00989,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00990,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
-CLM-00991,NEEDS_INFO,R3,"Nightly rate INR 16456.47 exceeds INR 4,000; documented prior approval is required."
-CLM-00992,NEEDS_INFO,R7,Business trip purpose is missing.
-CLM-00993,APPROVE,R1,"Combined daily meal total is INR 328.70, within the INR 800 cap."
-CLM-00994,NEEDS_INFO,R2,Cab time is missing and airport transfer is not documented.
-CLM-00995,APPROVE,R3,Nightly rate INR 2359.59 is within the cap or prior approval is recorded.
-CLM-00996,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
-CLM-00997,APPROVE,R1,"Combined daily meal total is INR 597.41, within the INR 800 cap."
-CLM-00998,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
-CLM-00999,APPROVE,R3,Nightly rate INR 3772.48 is within the cap or prior approval is recorded.
-CLM-01000,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01751,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01752,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01753,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01754,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01755,APPROVE,R3,Nightly rate INR 5074.27 is within the cap or prior approval is recorded.
+CLM-01756,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01757,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01758,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01759,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01760,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01761,APPROVE,R1,"Combined daily meal total is INR 577.65, within the INR 800 cap."
+CLM-01762,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01763,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01764,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01765,APPROVE,R1,"Combined daily meal total is INR 268.32, within the INR 800 cap."
+CLM-01766,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01767,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01768,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01769,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-01770,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-01771,APPROVE,R3,Nightly rate INR 2429.44 is within the cap or prior approval is recorded.
+CLM-01772,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01773,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01774,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01775,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01776,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01777,REJECT,R1,"Combined daily meal total is INR 906.92, above the INR 800 cap."
+CLM-01778,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01779,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01780,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01781,REJECT,R1,"Combined daily meal total is INR 840.99, above the INR 800 cap."
+CLM-01782,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01783,NEEDS_INFO,R3,"Nightly rate INR 8187.86 exceeds INR 4,000; documented prior approval is required."
+CLM-01784,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01785,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01786,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-01787,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01788,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01789,APPROVE,R1,"Combined daily meal total is INR 284.37, within the INR 800 cap."
+CLM-01790,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01791,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01792,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01793,APPROVE,R1,"Combined daily meal total is INR 411.07, within the INR 800 cap."
+CLM-01794,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01795,APPROVE,R3,Nightly rate INR 2078.84 is within the cap or prior approval is recorded.
+CLM-01796,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01797,APPROVE,R1,"Combined daily meal total is INR 507.25, within the INR 800 cap."
+CLM-01798,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01799,APPROVE,R3,Nightly rate INR 3847.45 is within the cap or prior approval is recorded.
+CLM-01800,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01801,APPROVE,R1,"Combined daily meal total is INR 450.00, within the INR 800 cap."
+CLM-01802,APPROVE,R1,"Combined daily meal total is INR 400.00, within the INR 800 cap."
+CLM-01803,NEEDS_INFO,R3,"Nightly rate INR 4514.22 exceeds INR 4,000; documented prior approval is required."
+CLM-01804,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01805,REJECT,R1,"Combined daily meal total is INR 978.35, above the INR 800 cap."
+CLM-01806,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01807,NEEDS_INFO,R3,"Nightly rate INR 12979.76 exceeds INR 4,000; documented prior approval is required."
+CLM-01808,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01809,REJECT,R1,"Combined daily meal total is INR 1005.49, above the INR 800 cap."
+CLM-01810,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01811,NEEDS_INFO,R3,"Nightly rate INR 4507.63 exceeds INR 4,000; documented prior approval is required."
+CLM-01812,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01813,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01814,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01815,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01816,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01817,APPROVE,R1,"Combined daily meal total is INR 357.96, within the INR 800 cap."
+CLM-01818,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01819,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01820,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01821,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01822,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01823,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01824,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01825,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01826,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01827,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01828,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01829,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-01830,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-01831,NEEDS_INFO,R3,"Nightly rate INR 7989.40 exceeds INR 4,000; documented prior approval is required."
+CLM-01832,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01833,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-01834,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01835,APPROVE,R3,Nightly rate INR 1477.42 is within the cap or prior approval is recorded.
+CLM-01836,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01837,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01838,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01839,NEEDS_INFO,R3,"Nightly rate INR 4761.90 exceeds INR 4,000; documented prior approval is required."
+CLM-01840,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01841,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01842,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01843,NEEDS_INFO,R3,"Nightly rate INR 9016.03 exceeds INR 4,000; documented prior approval is required."
+CLM-01844,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01845,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01846,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01847,APPROVE,R3,Nightly rate INR 3172.51 is within the cap or prior approval is recorded.
+CLM-01848,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01849,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01850,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01851,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01852,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01853,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01854,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01855,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-01856,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01857,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01858,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01859,APPROVE,R3,Nightly rate INR 767.98 is within the cap or prior approval is recorded.
+CLM-01860,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01861,APPROVE,R1,"Combined daily meal total is INR 660.22, within the INR 800 cap."
+CLM-01862,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01863,APPROVE,R3,Nightly rate INR 15299.82 is within the cap or prior approval is recorded.
+CLM-01864,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01865,APPROVE,R1,"Combined daily meal total is INR 695.83, within the INR 800 cap."
+CLM-01866,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01867,NEEDS_INFO,R3,"Nightly rate INR 5064.09 exceeds INR 4,000; documented prior approval is required."
+CLM-01868,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01869,APPROVE,R1,"Combined daily meal total is INR 468.32, within the INR 800 cap."
+CLM-01870,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01871,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01872,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01873,APPROVE,R1,"Combined daily meal total is INR 750.03, within the INR 800 cap."
+CLM-01874,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01875,NEEDS_INFO,R3,"Nightly rate INR 14777.00 exceeds INR 4,000; documented prior approval is required."
+CLM-01876,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01877,REJECT,R1,"Combined daily meal total is INR 889.65, above the INR 800 cap."
+CLM-01878,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01879,NEEDS_INFO,R3,"Nightly rate INR 14749.89 exceeds INR 4,000; documented prior approval is required."
+CLM-01880,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-01881,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01882,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01883,NEEDS_INFO,R3,"Nightly rate INR 5540.65 exceeds INR 4,000; documented prior approval is required."
+CLM-01884,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01885,APPROVE,R1,"Combined daily meal total is INR 277.80, within the INR 800 cap."
+CLM-01886,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01887,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01888,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-01889,APPROVE,R1,"Combined daily meal total is INR 373.28, within the INR 800 cap."
+CLM-01890,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01891,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-01892,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01893,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01894,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01895,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01896,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01897,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01898,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01899,APPROVE,R3,Nightly rate INR 1986.18 is within the cap or prior approval is recorded.
+CLM-01900,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01901,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01902,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01903,APPROVE,R3,Nightly rate INR 2132.25 is within the cap or prior approval is recorded.
+CLM-01904,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01905,APPROVE,R1,"Combined daily meal total is INR 707.93, within the INR 800 cap."
+CLM-01906,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01907,NEEDS_INFO,R3,"Nightly rate INR 9634.87 exceeds INR 4,000; documented prior approval is required."
+CLM-01908,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-01909,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01910,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01911,NEEDS_INFO,R3,"Nightly rate INR 4187.96 exceeds INR 4,000; documented prior approval is required."
+CLM-01912,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01913,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01914,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01915,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01916,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01917,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01918,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01919,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01920,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01921,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01922,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01923,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01924,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01925,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01926,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01927,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-01928,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01929,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01930,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01931,NEEDS_INFO,R3,"Nightly rate INR 4156.24 exceeds INR 4,000; documented prior approval is required."
+CLM-01932,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01933,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01934,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01935,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01936,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01937,APPROVE,R1,"Combined daily meal total is INR 723.79, within the INR 800 cap."
+CLM-01938,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01939,APPROVE,R3,Nightly rate INR 1544.07 is within the cap or prior approval is recorded.
+CLM-01940,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01941,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01942,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01943,APPROVE,R3,Nightly rate INR 3587.42 is within the cap or prior approval is recorded.
+CLM-01944,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01945,REJECT,R1,"Combined daily meal total is INR 870.84, above the INR 800 cap."
+CLM-01946,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01947,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-01948,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01949,REJECT,R1,"Combined daily meal total is INR 859.49, above the INR 800 cap."
+CLM-01950,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01951,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01952,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-01953,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01954,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01955,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01956,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01957,REJECT,R1,"Combined daily meal total is INR 1128.20, above the INR 800 cap."
+CLM-01958,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01959,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01960,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01961,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-01962,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01963,APPROVE,R3,Nightly rate INR 2704.42 is within the cap or prior approval is recorded.
+CLM-01964,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01965,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01966,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01967,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01968,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01969,APPROVE,R1,"Combined daily meal total is INR 747.61, within the INR 800 cap."
+CLM-01970,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-01971,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-01972,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01973,APPROVE,R1,"Combined daily meal total is INR 290.87, within the INR 800 cap."
+CLM-01974,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-01975,NEEDS_INFO,R3,"Nightly rate INR 4098.12 exceeds INR 4,000; documented prior approval is required."
+CLM-01976,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01977,APPROVE,R1,"Combined daily meal total is INR 295.43, within the INR 800 cap."
+CLM-01978,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01979,NEEDS_INFO,R3,"Nightly rate INR 6629.64 exceeds INR 4,000; documented prior approval is required."
+CLM-01980,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01981,REJECT,R1,"Combined daily meal total is INR 1101.79, above the INR 800 cap."
+CLM-01982,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01983,APPROVE,R3,Nightly rate INR 1426.09 is within the cap or prior approval is recorded.
+CLM-01984,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01985,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-01986,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01987,NEEDS_INFO,R3,"Nightly rate INR 13707.48 exceeds INR 4,000; documented prior approval is required."
+CLM-01988,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01989,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-01990,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01991,APPROVE,R3,Nightly rate INR 3330.80 is within the cap or prior approval is recorded.
+CLM-01992,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01993,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01994,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-01995,NEEDS_INFO,R3,"Nightly rate INR 6554.35 exceeds INR 4,000; documented prior approval is required."
+CLM-01996,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-01997,REJECT,R1,"Combined daily meal total is INR 803.12, above the INR 800 cap."
+CLM-01998,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-01999,NEEDS_INFO,R3,"Nightly rate INR 5680.95 exceeds INR 4,000; documented prior approval is required."
+CLM-02000,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02001,APPROVE,R1,"Combined daily meal total is INR 450.00, within the INR 800 cap."
+CLM-02002,APPROVE,R1,"Combined daily meal total is INR 400.00, within the INR 800 cap."
+CLM-02003,APPROVE,R3,Nightly rate INR 3331.82 is within the cap or prior approval is recorded.
+CLM-02004,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02005,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02006,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02007,APPROVE,R3,Nightly rate INR 1121.69 is within the cap or prior approval is recorded.
+CLM-02008,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02009,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02010,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02011,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02012,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02013,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02014,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02015,NEEDS_INFO,R3,"Nightly rate INR 7442.70 exceeds INR 4,000; documented prior approval is required."
+CLM-02016,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02017,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02018,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02019,NEEDS_INFO,R3,"Nightly rate INR 11390.06 exceeds INR 4,000; documented prior approval is required."
+CLM-02020,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02021,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02022,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02023,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02024,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02025,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02026,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02027,APPROVE,R3,Nightly rate INR 761.13 is within the cap or prior approval is recorded.
+CLM-02028,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02029,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02030,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02031,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02032,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02033,APPROVE,R1,"Combined daily meal total is INR 550.66, within the INR 800 cap."
+CLM-02034,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02035,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02036,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02037,APPROVE,R1,"Combined daily meal total is INR 671.31, within the INR 800 cap."
+CLM-02038,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02039,NEEDS_INFO,R3,"Nightly rate INR 15797.01 exceeds INR 4,000; documented prior approval is required."
+CLM-02040,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02041,REJECT,R1,"Combined daily meal total is INR 1017.18, above the INR 800 cap."
+CLM-02042,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02043,APPROVE,R3,Nightly rate INR 2479.73 is within the cap or prior approval is recorded.
+CLM-02044,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02045,REJECT,R1,"Combined daily meal total is INR 801.55, above the INR 800 cap."
+CLM-02046,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02047,NEEDS_INFO,R3,"Nightly rate INR 13933.20 exceeds INR 4,000; documented prior approval is required."
+CLM-02048,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02049,REJECT,R1,"Combined daily meal total is INR 1040.91, above the INR 800 cap."
+CLM-02050,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02051,NEEDS_INFO,R3,"Nightly rate INR 4037.15 exceeds INR 4,000; documented prior approval is required."
+CLM-02052,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02053,APPROVE,R1,"Combined daily meal total is INR 538.39, within the INR 800 cap."
+CLM-02054,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02055,NEEDS_INFO,R3,"Nightly rate INR 13130.93 exceeds INR 4,000; documented prior approval is required."
+CLM-02056,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02057,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02058,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02059,APPROVE,R3,Nightly rate INR 2804.74 is within the cap or prior approval is recorded.
+CLM-02060,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02061,APPROVE,R1,"Combined daily meal total is INR 404.08, within the INR 800 cap."
+CLM-02062,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02063,NEEDS_INFO,R3,"Nightly rate INR 15148.88 exceeds INR 4,000; documented prior approval is required."
+CLM-02064,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02065,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02066,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02067,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02068,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02069,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02070,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02071,NEEDS_INFO,R3,"Nightly rate INR 4893.76 exceeds INR 4,000; documented prior approval is required."
+CLM-02072,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02073,APPROVE,R1,"Combined daily meal total is INR 286.88, within the INR 800 cap."
+CLM-02074,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02075,APPROVE,R3,Nightly rate INR 1945.34 is within the cap or prior approval is recorded.
+CLM-02076,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02077,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02078,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02079,APPROVE,R3,Nightly rate INR 2955.73 is within the cap or prior approval is recorded.
+CLM-02080,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02081,REJECT,R1,"Combined daily meal total is INR 833.92, above the INR 800 cap."
+CLM-02082,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02083,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02084,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02085,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02086,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02087,NEEDS_INFO,R3,"Nightly rate INR 7366.67 exceeds INR 4,000; documented prior approval is required."
+CLM-02088,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02089,REJECT,R1,"Combined daily meal total is INR 962.26, above the INR 800 cap."
+CLM-02090,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02091,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02092,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02093,APPROVE,R1,"Combined daily meal total is INR 263.78, within the INR 800 cap."
+CLM-02094,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02095,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02096,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02097,REJECT,R1,"Combined daily meal total is INR 1143.74, above the INR 800 cap."
+CLM-02098,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02099,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02100,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02101,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02102,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02103,APPROVE,R3,Nightly rate INR 3204.19 is within the cap or prior approval is recorded.
+CLM-02104,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02105,APPROVE,R1,"Combined daily meal total is INR 625.48, within the INR 800 cap."
+CLM-02106,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02107,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02108,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02109,APPROVE,R1,"Combined daily meal total is INR 422.27, within the INR 800 cap."
+CLM-02110,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02111,NEEDS_INFO,R3,"Nightly rate INR 4216.69 exceeds INR 4,000; documented prior approval is required."
+CLM-02112,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02113,REJECT,R1,"Combined daily meal total is INR 1050.25, above the INR 800 cap."
+CLM-02114,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02115,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02116,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02117,APPROVE,R1,"Combined daily meal total is INR 619.76, within the INR 800 cap."
+CLM-02118,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02119,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02120,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02121,APPROVE,R1,"Combined daily meal total is INR 305.55, within the INR 800 cap."
+CLM-02122,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02123,NEEDS_INFO,R3,"Nightly rate INR 4192.71 exceeds INR 4,000; documented prior approval is required."
+CLM-02124,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02125,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02126,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02127,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02128,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02129,REJECT,R1,"Combined daily meal total is INR 991.43, above the INR 800 cap."
+CLM-02130,NEEDS_INFO,R2,Cab time is missing and airport transfer is not documented.
+CLM-02131,APPROVE,R3,Nightly rate INR 1498.66 is within the cap or prior approval is recorded.
+CLM-02132,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02133,APPROVE,R1,"Combined daily meal total is INR 475.27, within the INR 800 cap."
+CLM-02134,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02135,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02136,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02137,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02138,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02139,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02140,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02141,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02142,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02143,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02144,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02145,APPROVE,R1,"Combined daily meal total is INR 544.46, within the INR 800 cap."
+CLM-02146,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02147,APPROVE,R3,Nightly rate INR 1692.39 is within the cap or prior approval is recorded.
+CLM-02148,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02149,APPROVE,R1,"Combined daily meal total is INR 302.52, within the INR 800 cap."
+CLM-02150,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02151,APPROVE,R3,Nightly rate INR 4624.53 is within the cap or prior approval is recorded.
+CLM-02152,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02153,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02154,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02155,NEEDS_INFO,R3,"Nightly rate INR 4356.07 exceeds INR 4,000; documented prior approval is required."
+CLM-02156,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02157,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02158,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02159,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02160,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02161,REJECT,R1,"Combined daily meal total is INR 922.47, above the INR 800 cap."
+CLM-02162,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02163,NEEDS_INFO,R3,"Nightly rate INR 4557.16 exceeds INR 4,000; documented prior approval is required."
+CLM-02164,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02165,APPROVE,R1,"Combined daily meal total is INR 664.81, within the INR 800 cap."
+CLM-02166,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02167,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02168,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02169,APPROVE,R1,"Combined daily meal total is INR 495.66, within the INR 800 cap."
+CLM-02170,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02171,NEEDS_INFO,R3,"Nightly rate INR 7150.31 exceeds INR 4,000; documented prior approval is required."
+CLM-02172,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02173,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02174,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02175,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02176,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02177,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02178,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02179,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02180,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02181,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02182,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02183,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02184,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02185,REJECT,R1,"Combined daily meal total is INR 1084.98, above the INR 800 cap."
+CLM-02186,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02187,APPROVE,R3,Nightly rate INR 2887.47 is within the cap or prior approval is recorded.
+CLM-02188,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02189,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02190,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02191,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02192,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02193,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02194,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02195,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02196,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02197,APPROVE,R1,"Combined daily meal total is INR 734.40, within the INR 800 cap."
+CLM-02198,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02199,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02200,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02201,APPROVE,R1,"Combined daily meal total is INR 450.00, within the INR 800 cap."
+CLM-02202,APPROVE,R1,"Combined daily meal total is INR 400.00, within the INR 800 cap."
+CLM-02203,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02204,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02205,REJECT,R1,"Combined daily meal total is INR 890.25, above the INR 800 cap."
+CLM-02206,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02207,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02208,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02209,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02210,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02211,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02212,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02213,REJECT,R1,"Combined daily meal total is INR 1140.35, above the INR 800 cap."
+CLM-02214,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02215,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02216,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02217,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02218,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02219,NEEDS_INFO,R3,"Nightly rate INR 4270.74 exceeds INR 4,000; documented prior approval is required."
+CLM-02220,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02221,APPROVE,R1,"Combined daily meal total is INR 308.65, within the INR 800 cap."
+CLM-02222,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02223,APPROVE,R3,Nightly rate INR 4184.87 is within the cap or prior approval is recorded.
+CLM-02224,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02225,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02226,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02227,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02228,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02229,REJECT,R1,"Combined daily meal total is INR 874.02, above the INR 800 cap."
+CLM-02230,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02231,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02232,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02233,APPROVE,R1,"Combined daily meal total is INR 580.46, within the INR 800 cap."
+CLM-02234,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02235,NEEDS_INFO,R3,"Nightly rate INR 4482.64 exceeds INR 4,000; documented prior approval is required."
+CLM-02236,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02237,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02238,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02239,APPROVE,R3,Nightly rate INR 1258.34 is within the cap or prior approval is recorded.
+CLM-02240,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02241,REJECT,R1,"Combined daily meal total is INR 972.41, above the INR 800 cap."
+CLM-02242,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02243,NEEDS_INFO,R3,"Nightly rate INR 4702.23 exceeds INR 4,000; documented prior approval is required."
+CLM-02244,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02245,APPROVE,R1,"Combined daily meal total is INR 753.65, within the INR 800 cap."
+CLM-02246,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02247,APPROVE,R3,Nightly rate INR 2888.65 is within the cap or prior approval is recorded.
+CLM-02248,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02249,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02250,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02251,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02252,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02253,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02254,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02255,NEEDS_INFO,R3,"Nightly rate INR 4370.05 exceeds INR 4,000; documented prior approval is required."
+CLM-02256,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02257,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02258,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02259,APPROVE,R3,Nightly rate INR 949.08 is within the cap or prior approval is recorded.
+CLM-02260,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02261,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02262,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02263,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02264,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02265,REJECT,R1,"Combined daily meal total is INR 1121.48, above the INR 800 cap."
+CLM-02266,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02267,NEEDS_INFO,R3,"Nightly rate INR 4221.23 exceeds INR 4,000; documented prior approval is required."
+CLM-02268,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02269,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02270,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02271,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02272,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02273,REJECT,R1,"Combined daily meal total is INR 1148.04, above the INR 800 cap."
+CLM-02274,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02275,APPROVE,R3,Nightly rate INR 1581.72 is within the cap or prior approval is recorded.
+CLM-02276,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02277,APPROVE,R1,"Combined daily meal total is INR 452.78, within the INR 800 cap."
+CLM-02278,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02279,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02280,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02281,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02282,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02283,APPROVE,R3,Nightly rate INR 926.97 is within the cap or prior approval is recorded.
+CLM-02284,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02285,APPROVE,R1,"Combined daily meal total is INR 617.07, within the INR 800 cap."
+CLM-02286,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02287,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02288,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02289,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02290,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02291,APPROVE,R3,Nightly rate INR 3653.83 is within the cap or prior approval is recorded.
+CLM-02292,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02293,REJECT,R1,"Combined daily meal total is INR 1001.50, above the INR 800 cap."
+CLM-02294,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02295,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02296,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02297,APPROVE,R1,"Combined daily meal total is INR 281.04, within the INR 800 cap."
+CLM-02298,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02299,APPROVE,R3,Nightly rate INR 3185.83 is within the cap or prior approval is recorded.
+CLM-02300,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02301,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02302,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02303,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02304,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02305,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02306,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02307,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02308,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02309,APPROVE,R1,"Combined daily meal total is INR 320.84, within the INR 800 cap."
+CLM-02310,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02311,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02312,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02313,APPROVE,R1,"Combined daily meal total is INR 719.33, within the INR 800 cap."
+CLM-02314,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02315,NEEDS_INFO,R3,"Nightly rate INR 4120.48 exceeds INR 4,000; documented prior approval is required."
+CLM-02316,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02317,REJECT,R1,"Combined daily meal total is INR 1120.95, above the INR 800 cap."
+CLM-02318,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02319,APPROVE,R3,Nightly rate INR 915.80 is within the cap or prior approval is recorded.
+CLM-02320,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02321,REJECT,R1,"Combined daily meal total is INR 810.76, above the INR 800 cap."
+CLM-02322,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02323,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02324,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02325,REJECT,R1,"Combined daily meal total is INR 1008.00, above the INR 800 cap."
+CLM-02326,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02327,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02328,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02329,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02330,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02331,APPROVE,R3,Nightly rate INR 3170.87 is within the cap or prior approval is recorded.
+CLM-02332,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02333,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02334,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02335,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02336,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02337,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02338,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02339,NEEDS_INFO,R3,"Nightly rate INR 6941.07 exceeds INR 4,000; documented prior approval is required."
+CLM-02340,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02341,REJECT,R1,"Combined daily meal total is INR 1095.99, above the INR 800 cap."
+CLM-02342,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02343,NEEDS_INFO,R3,"Nightly rate INR 4148.73 exceeds INR 4,000; documented prior approval is required."
+CLM-02344,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02345,APPROVE,R1,"Combined daily meal total is INR 502.94, within the INR 800 cap."
+CLM-02346,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02347,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02348,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02349,APPROVE,R1,"Combined daily meal total is INR 515.27, within the INR 800 cap."
+CLM-02350,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02351,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02352,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02353,APPROVE,R1,"Combined daily meal total is INR 381.35, within the INR 800 cap."
+CLM-02354,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02355,APPROVE,R3,Nightly rate INR 1298.47 is within the cap or prior approval is recorded.
+CLM-02356,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02357,APPROVE,R1,"Combined daily meal total is INR 663.23, within the INR 800 cap."
+CLM-02358,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02359,NEEDS_INFO,R3,"Nightly rate INR 15678.17 exceeds INR 4,000; documented prior approval is required."
+CLM-02360,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02361,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02362,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02363,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02364,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02365,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02366,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02367,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02368,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02369,APPROVE,R1,"Combined daily meal total is INR 376.88, within the INR 800 cap."
+CLM-02370,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02371,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02372,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02373,REJECT,R1,"Combined daily meal total is INR 886.83, above the INR 800 cap."
+CLM-02374,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02375,APPROVE,R3,Nightly rate INR 1285.53 is within the cap or prior approval is recorded.
+CLM-02376,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02377,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02378,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02379,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02380,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02381,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02382,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02383,APPROVE,R3,Nightly rate INR 3718.91 is within the cap or prior approval is recorded.
+CLM-02384,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02385,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02386,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02387,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02388,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02389,APPROVE,R1,"Combined daily meal total is INR 645.75, within the INR 800 cap."
+CLM-02390,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02391,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02392,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02393,APPROVE,R1,"Combined daily meal total is INR 783.16, within the INR 800 cap."
+CLM-02394,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02395,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02396,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02397,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02398,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02399,NEEDS_INFO,R3,"Nightly rate INR 13568.78 exceeds INR 4,000; documented prior approval is required."
+CLM-02400,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02401,APPROVE,R1,"Combined daily meal total is INR 450.00, within the INR 800 cap."
+CLM-02402,APPROVE,R1,"Combined daily meal total is INR 400.00, within the INR 800 cap."
+CLM-02403,APPROVE,R3,Nightly rate INR 4301.88 is within the cap or prior approval is recorded.
+CLM-02404,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02405,APPROVE,R1,"Combined daily meal total is INR 543.88, within the INR 800 cap."
+CLM-02406,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02407,APPROVE,R3,Nightly rate INR 3924.38 is within the cap or prior approval is recorded.
+CLM-02408,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02409,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02410,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02411,NEEDS_INFO,R3,"Nightly rate INR 5923.04 exceeds INR 4,000; documented prior approval is required."
+CLM-02412,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02413,APPROVE,R1,"Combined daily meal total is INR 528.70, within the INR 800 cap."
+CLM-02414,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02415,NEEDS_INFO,R3,"Nightly rate INR 5558.00 exceeds INR 4,000; documented prior approval is required."
+CLM-02416,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02417,APPROVE,R1,"Combined daily meal total is INR 717.36, within the INR 800 cap."
+CLM-02418,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02419,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02420,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02421,REJECT,R1,"Combined daily meal total is INR 1132.67, above the INR 800 cap."
+CLM-02422,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02423,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02424,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02425,APPROVE,R1,"Combined daily meal total is INR 391.15, within the INR 800 cap."
+CLM-02426,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02427,APPROVE,R3,Nightly rate INR 3309.95 is within the cap or prior approval is recorded.
+CLM-02428,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02429,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02430,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02431,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02432,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02433,REJECT,R1,"Combined daily meal total is INR 991.15, above the INR 800 cap."
+CLM-02434,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02435,NEEDS_INFO,R3,"Nightly rate INR 6441.86 exceeds INR 4,000; documented prior approval is required."
+CLM-02436,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02437,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02438,NEEDS_INFO,R5,Missing required receipt fields: bill_number.
+CLM-02439,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02440,NEEDS_INFO,R5,Receipt total is unclear; request a legible itemised receipt.
+CLM-02441,REJECT,R1,"Combined daily meal total is INR 977.68, above the INR 800 cap."
+CLM-02442,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02443,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02444,NEEDS_INFO,R5,Missing required receipt fields: vendor.
+CLM-02445,REJECT,R1,"Combined daily meal total is INR 956.03, above the INR 800 cap."
+CLM-02446,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02447,APPROVE,R3,Nightly rate INR 3250.24 is within the cap or prior approval is recorded.
+CLM-02448,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02449,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02450,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02451,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02452,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02453,APPROVE,R1,"Combined daily meal total is INR 409.39, within the INR 800 cap."
+CLM-02454,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02455,APPROVE,R3,Nightly rate INR 2333.04 is within the cap or prior approval is recorded.
+CLM-02456,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02457,REJECT,R1,"Combined daily meal total is INR 851.24, above the INR 800 cap."
+CLM-02458,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02459,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02460,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02461,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02462,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02463,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02464,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02465,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02466,APPROVE,R2,Cab is eligible because it was after 21:00 or marked as an airport transfer.
+CLM-02467,NEEDS_INFO,R3,"Nightly rate INR 4795.06 exceeds INR 4,000; documented prior approval is required."
+CLM-02468,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02469,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02470,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02471,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02472,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02473,APPROVE,R1,"Combined daily meal total is INR 513.88, within the INR 800 cap."
+CLM-02474,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02475,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02476,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02477,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02478,NEEDS_INFO,R5,Missing required receipt fields: amount.
+CLM-02479,NEEDS_INFO,R3,"Nightly rate INR 5742.42 exceeds INR 4,000; documented prior approval is required."
+CLM-02480,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02481,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02482,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02483,NEEDS_INFO,R3,"Nightly rate INR 13846.74 exceeds INR 4,000; documented prior approval is required."
+CLM-02484,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02485,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02486,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02487,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02488,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02489,APPROVE,R1,"Combined daily meal total is INR 289.43, within the INR 800 cap."
+CLM-02490,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02491,NEEDS_INFO,R5,"Missing required receipt fields: vendor, bill_number."
+CLM-02492,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.
+CLM-02493,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02494,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02495,NEEDS_INFO,R3,"Nightly rate INR 4865.32 exceeds INR 4,000; documented prior approval is required."
+CLM-02496,NEEDS_INFO,R8,Weekend expense requires a manager note explaining business necessity.
+CLM-02497,NEEDS_INFO,R7,Business trip purpose is missing.
+CLM-02498,REJECT,R2,Cab is neither after 21:00 nor an airport transfer.
+CLM-02499,NEEDS_INFO,R9,International travel expense requires documented prior approval.
+CLM-02500,APPROVE,R4,Train expense has required receipt fields and a stated business purpose.

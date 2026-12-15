@@ -6,3 +6,11 @@ __pycache__/
 runtime/
 reports/
 data/private_test_labels.csv
+
+!reports/
+reports/*
+!reports/dev_evaluation.json
+!reports/data_validation.json
+!reports/query_plans.json
+!reports/dev_error_analysis.csv
+!reports/LOCAL_VALIDATION.txt

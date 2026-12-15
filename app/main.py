@@ -3,6 +3,7 @@ from dotenv import load_dotenv
 load_dotenv()
 from pathlib import Path
 from fastapi import FastAPI, HTTPException, UploadFile, File
+from pydantic import BaseModel, Field
 from fastapi.responses import FileResponse
 from fastapi.staticfiles import StaticFiles
 from app.models import ClaimInput, DecisionOutput
@@ -14,6 +15,9 @@ from app.ai import retrieve_policy_semantic, assess_with_llm, ask_policy, llm_en
 logging.basicConfig(level=logging.INFO); log=logging.getLogger('expense-checker')
 ROOT=Path(__file__).resolve().parents[1]
 app=FastAPI(title='Expense Claim Checker',version=os.getenv('APP_VERSION','1.0.0'),description='Synthetic-data reimbursement review prototype')
+class PolicyQuestion(BaseModel):
+    question: str = Field(min_length=3, max_length=1000)
+
 app.mount('/static',StaticFiles(directory=ROOT/'app'/'static'),name='static')
 @app.on_event('startup')
 def startup(): init_db()
@@ -64,3 +68,20 @@ def sample_claims():
     path=ROOT/'data'/'claims_dev.csv'
     if not path.exists(): return []
     with path.open(encoding='utf-8') as f: return list(csv.DictReader(f))[:12]
+
+
+@app.get('/ai/status')
+def ai_status():
+    sample=retrieve_policy_semantic("meal reimbursement daily cap",top_k=1)
+    mode=sample[0].get('retrieval_mode','unknown') if sample else 'unavailable'
+    return {'embedding_model':os.getenv('RAG_EMBEDDING_MODEL','sentence-transformers/all-MiniLM-L6-v2'),
+            'retrieval_mode':mode,'llm_enabled':llm_enabled(),
+            'llm_provider':'openrouter' if os.getenv('OPENROUTER_API_KEY') else ('openai' if os.getenv('OPENAI_API_KEY') else None),
+            'llm_model':os.getenv('OPENROUTER_MODEL','openrouter/free') if os.getenv('OPENROUTER_API_KEY') else os.getenv('OPENAI_MODEL','gpt-4.1-mini')}
+
+@app.post('/ai/ask')
+def ai_ask(payload: PolicyQuestion):
+    try: return ask_policy(payload.question)
+    except Exception as e:
+        log.exception('Policy assistant request failed')
+        raise HTTPException(502,'Policy assistant provider request failed; check API key, model availability and quota.')

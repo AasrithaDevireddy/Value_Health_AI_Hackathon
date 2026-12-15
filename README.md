@@ -1,124 +1,224 @@
-# ClaimWise — Expense Claim Checker (Track A)
+# ClaimWise — Expense Claim Checker
+**ValueHealth AI/ML Hiring Hackathon · Track A**
 
-A local expense-review prototype with a web dashboard, receipt OCR, semantic retrieval-augmented generation (RAG) over numbered reimbursement policies, optional OpenAI LLM assessment, deterministic financial controls, audit history, SQLite persistence, synthetic datasets and automated tests.
+ClaimWise is an expense-claim review prototype that extracts information from receipts, retrieves relevant reimbursement-policy rules, and evaluates claims using deterministic Python and SQL controls. It includes a web dashboard, synthetic datasets, claim history, audit records, evaluation scripts and optional LLM-assisted explanations.
 
-> **Important:** all generated records and vendor names are fictional. This is a hackathon prototype, not a financial or tax compliance product. Review extracted fields before submission. Policy passages are retrieved using sentence-transformer embeddings. When `OPENAI_API_KEY` is configured, an LLM produces a grounded advisory explanation. The LLM is not allowed to authorize payment: deterministic Python/SQL controls remain the final decision authority. Without an API key, semantic RAG still works and LLM assessment is explicitly shown as not configured.
+**Important:** All included employee IDs, vendors, claims and receipts are fictional. This is a hackathon prototype, not a financial, tax or legal compliance product. Receipt extraction is best-effort and extracted values must be checked by a human. The LLM is advisory only; deterministic policy controls determine the final decision.
 
-## Quick start (Windows PowerShell)
+## 1. Features
+
+- Web dashboard for claim submission, claim history, policy rules and overview statistics.
+- Receipt extraction from supported text PDFs and TXT files, with OCR support for scanned PDFs and image receipts when Tesseract is installed.
+- Validation of claim identifiers, categories, amounts, dates and relevant claim fields.
+- Numbered reimbursement policy with explicit `APPROVE`, `REJECT` and `NEEDS_INFO` outcomes.
+- Policy retrieval using sentence-transformer embeddings and cosine similarity, with a lexical fallback if the embedding model cannot be loaded.
+- Optional OpenRouter or OpenAI LLM explanations grounded in retrieved policy passages. The LLM cannot authorize payment or override deterministic controls.
+- Duplicate-claim checks and same-employee, same-day meal aggregation.
+- PostgreSQL support, SQLite fallback, parameterised queries, audit history and database indexes.
+- Health and version endpoints, automated tests and evaluation/prediction scripts.
+
+## 2. Quick start
+
+### Option A — PostgreSQL with Docker Compose
+
+Prerequisites: Docker Engine or Docker Desktop with Docker Compose.
+
+1. Create your local environment file:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+2. Set a secure local `POSTGRES_PASSWORD` in `.env`. Add an LLM API key only if you want LLM-generated explanations. **Never commit `.env`.**
+
+3. Build and start the services:
+
+   ```powershell
+   docker compose up --build -d
+   ```
+
+4. Generate the synthetic claims and history:
+
+   ```powershell
+   docker compose exec api python scripts/generate_data.py --claims 2500 --history 250000
+   ```
+
+5. Load the historical claims:
+
+   ```powershell
+   docker compose exec api python scripts/load_data.py
+   ```
+
+6. Run development evaluation, generate held-out predictions and validate the output:
+
+   ```powershell
+   docker compose exec api python scripts/evaluate.py
+   docker compose exec api python scripts/predict_test.py
+   docker compose exec api python scripts/validate_submission.py
+   ```
+
+7. Capture query-plan evidence on a disposable database:
+
+   ```powershell
+   docker compose exec api python scripts/query_plan_report.py --before-after
+   ```
+
+8. Open the dashboard and API documentation:
+
+   - Dashboard: http://localhost:8000/
+   - API documentation: http://localhost:8000/docs
+
+### Option B — Local SQLite setup (Windows PowerShell)
+
+Prerequisites: Python version compatible with the pinned dependencies.
 
 ```powershell
 python -m venv .venv
 .venv\Scripts\Activate.ps1
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 python scripts/generate_data.py --claims 2500 --history 250000
 python scripts/load_data.py
+python scripts/evaluate.py
+python scripts/predict_test.py
+python scripts/validate_submission.py
+```
+
+Start the application:
+
+```powershell
 uvicorn app.main:app --reload
 ```
 
-Open **http://127.0.0.1:8000/** for the dashboard and **http://127.0.0.1:8000/docs** for API documentation. The root route serves the frontend; `/docs` is the API explorer, not the dashboard.
+Open http://127.0.0.1:8000/ for the dashboard and http://127.0.0.1:8000/docs for the API explorer.
 
-macOS/Linux activation: `source .venv/bin/activate`.
+For macOS/Linux, activate the environment with:
 
-## Dataset
+```bash
+source .venv/bin/activate
+```
 
-`python scripts/generate_data.py` creates 2,500 synthetic claims (1,750 dev, 750 held-out test), mixed-format sample receipts (PDF, PNG and TXT) and 250,000 historical claims. Seed: `20261214`. Change sizes with `--claims` and `--history`. Dev labels are in `data/dev_labels.csv`. Test labels are generated locally as `data/private_test_labels.csv` and are excluded from Git. Never tune on private test labels. Test inputs are `data/claims_test.csv`.
+## 3. Synthetic data and leakage controls
 
-The generator includes missing vendor/invoice/amount, unclear totals, missing business purpose, duplicate invoices, cab time boundaries, airport transfers, hotel approval boundaries and category variation. These are synthetic rule scenarios, not representative real-world frequency estimates.
+The dataset is generated locally by `scripts/generate_data.py`. It contains no third-party or real-world personal data.
 
-## AI / RAG setup
+Default generated dataset:
 
-1. Install the Python dependencies: `pip install -r requirements.txt`.
-2. Copy `.env.example` to `.env` and set `OPENROUTER_API_KEY` for the free OpenRouter model router (recommended), or `OPENAI_API_KEY` for paid OpenAI. Never commit `.env`.
-3. Optionally set `OPENROUTER_MODEL` (default `openrouter/free`) or `OPENAI_MODEL` (default `gpt-4.1-mini`) and `RAG_EMBEDDING_MODEL` (default `sentence-transformers/all-MiniLM-L6-v2`).
-4. Start the app. The first semantic retrieval downloads the embedding model if it is not already cached; internet access is required for that first download.
-5. Visit the Policy Rules page and use **Ask the policy assistant**, or submit a claim to see retrieved passages and the optional LLM advisory.
+| Dataset | Rows |
+|---|---:|
+| Development claims | 1,750 |
+| Held-out test claims | 750 |
+| Development labels | 1,750 |
+| Synthetic historical claims | 250,000 |
 
-Endpoints: `GET /ai/status`, `POST /ai/ask` with `{"question":"..."}`. `POST /claims/decide` returns semantic policy passages and an `ai_assessment` object. If the embedding model cannot load, the application explicitly falls back to lexical retrieval; check `retrieval_mode` in the response. Do not claim semantic retrieval was active for a run if the mode says `lexical_fallback`.
+- Seed: `20261214`.
+- Development inputs: `data/claims_dev.csv`.
+- Development labels: `data/dev_labels.csv`.
+- Held-out inputs: `data/claims_test.csv`.
+- Private held-out labels: `data/private_test_labels.csv` (local only; must not be committed).
+- Historical data: `data/claims_history.csv`.
 
-## Main features
+The prediction script must use the held-out input file only. Do not inspect private test labels or use them to tune rules, prompts, thresholds or code. The validation script checks that the generated prediction IDs match the held-out input IDs.
 
-- Responsive dashboard with overview, claim submission, claim history and policy pages.
-- Receipt extraction from text PDFs and TXT; OCR for scanned PDFs and PNG/JPG/WEBP images using Tesseract. Includes a mixed-format synthetic receipt sample pack. Extracted values populate the review form; all values must be verified by a human.
-- Pydantic validation: required identifiers, category enum, positive bounded amount, date parsing, bounded text, hotel nights and 24-hour time validation.
-- Semantic policy RAG using `sentence-transformers/all-MiniLM-L6-v2` embeddings and cosine similarity over numbered policy passages.
-- Optional OpenAI LLM assessment (`gpt-4.1-mini` by default) that explains the retrieved policy, returns structured advisory output and cites retrieved rule IDs.
-- LLM is advisory; deterministic Python/SQL controls decide the final reimbursement outcome, including duplicate and daily-cap enforcement.
-- Explicit `APPROVE`, `REJECT`, `NEEDS_INFO` decisions with rule citation, reason and rule-engine confidence indicator.
-- Duplicate lookup across historical and submitted claims.
-- SQL aggregation for same-employee same-day meal totals.
-- SQLite schema constraints, parameterised queries, audit log, employee/date and duplicate indexes.
-- Health, version, policy, claims, stats and query-plan endpoints.
+The synthetic scenarios include missing fields, unclear totals, duplicate invoices, cab time boundaries, airport transfers, hotel approval boundaries and same-employee same-day meal claims. These are designed test cases, not estimates of real-world claim frequencies.
 
-## API
+See `DATA.md` for generation details, fields, split information, limitations and leakage controls.
 
-| Method | Path | Purpose |
+## 4. Policy and decision approach
+
+The policy is defined in `policy.md` and the accompanying policy-book PDF. Each decision should include its outcome, explanation and relevant rule reference.
+
+The application uses deterministic Python and SQL checks for the final reimbursement decision. The optional LLM provides an advisory explanation only. It must not override the policy engine's outcome.
+
+The project includes proposed policy extensions R8 and R9. These must not be described as official organiser-announced rules unless the team has verified the exact wording with the organisers.
+
+## 5. AI and semantic retrieval configuration
+
+Copy `.env.example` to `.env` and configure one of the following only if LLM explanations are required:
+
+- `OPENROUTER_API_KEY` and optionally `OPENROUTER_MODEL`.
+- `OPENAI_API_KEY` and optionally `OPENAI_MODEL`.
+
+The default embedding model is `sentence-transformers/all-MiniLM-L6-v2`, configurable through `RAG_EMBEDDING_MODEL`. The first use may require an internet connection to download the model.
+
+If embedding retrieval cannot be loaded, the application falls back to lexical retrieval. Check the `retrieval_mode` field in the API response. A run marked `lexical_fallback` must not be reported as an embedding-based semantic retrieval run.
+
+The LLM API key is optional. No secret key should be stored in source code or committed to the repository.
+
+## 6. API endpoints
+
+| Method | Endpoint | Purpose |
 |---|---|---|
 | GET | `/` | Web dashboard |
-| GET | `/health` | Liveness |
-| GET | `/version` | App/model/commit version |
-| GET | `/policy` | Numbered policy |
-| GET | `/ai/status` | Embedding/LLM configuration status |
-| POST | `/ai/ask` | Semantic RAG policy question answering |
-| POST | `/extract` | Extract fields from uploaded receipt |
-| POST | `/claims/decide` | Validate, decide and persist a claim |
-| GET | `/claims?limit=100` | Recent claims and latest decisions |
-| GET | `/dashboard/stats` | Dashboard counts |
-| GET | `/database/query-plans` | SQLite query plan evidence |
+| GET | `/health` | Health check |
+| GET | `/version` | Application and version information |
+| GET | `/policy` | Numbered reimbursement policy |
+| GET | `/ai/status` | Embedding and LLM configuration status |
+| POST | `/ai/ask` | Ask a policy question |
+| POST | `/extract` | Extract fields from a receipt |
+| POST | `/claims/decide` | Validate, evaluate and persist a claim |
+| GET | `/claims?limit=100` | Retrieve recent claims and decisions |
+| GET | `/dashboard/stats` | Dashboard statistics |
+| GET | `/database/query-plans` | Query-plan information |
 | POST | `/database/indexes` | Create history indexes |
 
-Example request:
+Interactive API documentation is available at `/docs` while the application is running.
 
-```json
-{
-  "claim_id":"CLM-DEMO-001",
-  "employee_id":"EMP-001",
-  "expense_date":"2026-12-01",
-  "category":"MEAL",
-  "vendor":"Northstar Cafe",
-  "bill_number":"INV-DEMO-001",
-  "amount":650,
-  "trip_purpose":"Client meeting"
-}
-```
+## 7. Tests and evaluation
 
-## Run tests and evaluation
+Run the automated tests:
 
 ```powershell
-pytest -q
-python scripts/evaluate.py
-python scripts/predict_test.py
+python -m pytest -q
 ```
 
-The evaluation compares deterministic decisions with the synthetic development labels and writes `reports/dev_evaluation.json`. Since labels are generated from an explicit synthetic rule oracle, accuracy is only a pipeline consistency check, not independent evidence of real-world performance. The held-out prediction script reads only test inputs, not private test labels.
+Run the development evaluation and held-out prediction pipeline:
 
-## Database and query plans
+```powershell
+python scripts/evaluate.py
+python scripts/predict_test.py
+python scripts/validate_submission.py
+```
 
-SQLite is used for a zero-configuration local prototype. `claims`, `decisions`, `audit_log` and `claims_history` are separate tables. Indexes support employee/date history lookup and duplicate lookup. Query plans can be inspected through `/database/query-plans`. Run `EXPLAIN QUERY PLAN` before and after index creation if you need comparative evidence; report the actual output from your machine. SQLite does not implement PostgreSQL declarative partitioning. For the 50-million-row design discussion, monthly range partitioning by expense_date is a reasonable PostgreSQL proposal, but it is not implemented here.
+The development evaluation compares the deterministic system's decisions with synthetic development labels and writes the evaluation report under `reports/`. The labels are generated from a synthetic rule oracle. Therefore, development accuracy measures consistency with that generator; it is not independent evidence of real-world performance.
 
-## Two-member ownership proposal
+Held-out predictions are generated from `data/claims_test.csv`. Do not report held-out accuracy unless the organisers provide an authorised evaluation result. The prediction file committed for submission must match the organiser's required template and contain one decision and rule reference for every held-out claim.
 
-- Member 1: policy engine, policy retrieval, edge-case rules, evaluation and tests for decisions.
-- Member 2: receipt extraction, validation/API, database schema/queries, frontend and API tests.
-- Both: data generation review, integration, query-plan interpretation, documentation and final verification.
+## 8. Database design and query-plan evidence
 
-Each person must make their own meaningful commits and be able to explain/debug the entire request-to-decision flow.
+The application supports PostgreSQL and a local SQLite fallback. The data model separates claims, decisions, audit records and historical claims. Indexes support employee/date lookups and duplicate-claim checks. Parameterised queries are used for database operations.
 
-## Before hackathon submission
+The repository includes query-plan reporting. Run the before/after report against a disposable database and retain the actual generated output as evidence. Query plans can vary with database engine, table size, statistics and data distribution.
 
-1. Confirm the organiser's acceptance of a two-member team; the supplied brief states three members.
-2. Merge into the required starter repository if the organiser requires it.
-3. At kickoff, incorporate the new 2–3 policy rules and data-layer change. This starter cannot anticipate rules not yet announced.
-4. Verify the final policy text with the organisers' announced requirements; this demo policy is self-authored.
-5. Run all tests and scripts from a clean clone; inspect the generated query plans.
-6. Update `AI_USAGE.md` with actual tools used and three concrete mistakes caught during your work. Do not claim experiences that did not happen.
-7. Commit the correct predictions file in the organiser's required format before the code freeze. Keep private labels out of the public repository.
+PostgreSQL runtime validation must be confirmed by a successful PostgreSQL test run. SQLite test results alone do not establish PostgreSQL integration success.
 
-## Known limitations
+Monthly PostgreSQL range partitioning is a design consideration for a much larger history table; it is not claimed as implemented unless the repository contains and successfully tests the corresponding migration.
 
-- If the embedding model cannot be downloaded/loaded, retrieval falls back to lexical matching and reports `lexical_fallback`. Configure an OpenRouter API key (free model router) or OpenAI API key to enable generative answers; no API key is bundled.
-- Regex extraction is best-effort; scanned PDFs need OCR separately, and OCR may misread amounts/dates.
-- SQLite is local single-node storage; PostgreSQL migrations, partitioning and production concurrency controls are not included.
-- Daily meal aggregation includes previously persisted claims, but the exact policy interpretation for pending claims must be confirmed.
-- A cab claim with no time and no airport flag is sent to `NEEDS_INFO`; the rule text should be reconciled with the final official policy.
-- Rule confidence is a hand-set indicator, not calibrated probability.
-- The generated synthetic labels use a rule oracle. Real unseen claims can behave differently.
+## 9. Documentation
+
+- `policy.md` — numbered reimbursement policy.
+- `docs/claimwise_policy_book.pdf` — policy-book PDF.
+- `docs/data_model.md` — data model, schema and database design.
+- `docs/API_REFERENCE.md` — API endpoint reference.
+- `docs/runbook.md` — setup and troubleshooting.
+- `docs/evaluation.md` — evaluation methodology and error analysis, if present in the final repository.
+- `DATA.md` — data generation, fields, split, limitations and leakage controls.
+- `AI_USAGE.md` — AI tools used, issues found and human review/ownership disclosure.
+
+The team should confirm that every linked document exists in the repository before submission. Do not leave broken documentation links.
+
+## 10. Team ownership
+
+The README and `AI_USAGE.md` must identify which team member built and reviewed each part. Each team member must make meaningful commits using their own GitHub account and be able to explain the work they contributed.
+
+The current team has two members. The supplied hackathon brief specifies a three-member team, so acceptance of the two-member team must be confirmed with the organisers.
+
+## 11. Known limitations
+
+- All data and labels are synthetic and generated from a rule oracle.
+- OCR and receipt extraction can misread dates, amounts or vendor details; human verification is required.
+- Embedding retrieval requires the model to be available locally; otherwise the application uses lexical fallback.
+- LLM explanations require a separately configured API key and are not required for deterministic decisions.
+- SQLite is intended as a lightweight local fallback, not a production multi-node database.
+- PostgreSQL runtime and load-test claims should be made only after successful execution against PostgreSQL.
+- Production concurrency, large-scale load and real-world reimbursement accuracy have not been established.
+- Proposed policy extensions and policy interpretations must be reconciled with the organisers' final instructions.

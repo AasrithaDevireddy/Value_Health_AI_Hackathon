@@ -9,6 +9,8 @@ POLICY = {
  'R5':'Missing vendor, bill number, amount, expense date, or an unclear receipt total requires more information. Invalid or unreadable evidence must not be approved.',
  'R6':'The same vendor, bill number, expense date and amount may be reimbursed only once. Duplicate claims are rejected.',
  'R7':'Every expense must have a stated business trip purpose. A missing business purpose requires more information.',
+ 'R8':'Weekend expenses (Saturday or Sunday) require a manager note explaining the business necessity. Missing notes require more information.',
+ 'R9':'International business travel expenses require documented prior approval. Missing approval requires more information.',
 }
 @dataclass
 class Outcome:
@@ -34,6 +36,15 @@ def decide(c:dict, duplicate=False, meal_day_total=None)->Outcome:
     try: amount=float(c['amount'])
     except (TypeError,ValueError): return Outcome('NEEDS_INFO','R5','Amount is not a valid number.',.99)
     if amount<=0: return Outcome('NEEDS_INFO','R5','Amount must be greater than zero.',.99)
+    # Proposed kickoff extensions; confirm wording with organisers before representing them as official.
+    try:
+        is_weekend = __import__('datetime').date.fromisoformat(str(c.get('expense_date'))).weekday() >= 5
+    except Exception:
+        is_weekend = False
+    if is_weekend and not c.get('manager_note'):
+        return Outcome('NEEDS_INFO','R8','Weekend expense requires a manager note explaining business necessity.',.96)
+    if str(c.get('trip_type','DOMESTIC')).upper() == 'INTERNATIONAL' and not c.get('prior_approval'):
+        return Outcome('NEEDS_INFO','R9','International travel expense requires documented prior approval.',.96)
     cat=c.get('category')
     if cat=='MEAL':
         total=float(meal_day_total if meal_day_total is not None else amount)
@@ -43,7 +54,7 @@ def decide(c:dict, duplicate=False, meal_day_total=None)->Outcome:
         tm=c.get('expense_time'); late=False
         if tm:
             try:
-                hh,mm=map(int,tm.split(':')[:2]); late=(hh>21 or hh==21) or hh<5
+                hh,mm=map(int,tm.split(':')[:2]); late=(hh>21 or (hh==21 and mm>0))
             except Exception: return Outcome('NEEDS_INFO','R5','Cab time is invalid; provide a valid 24-hour time.',.8)
         if late or c.get('airport_trip'): return Outcome('APPROVE','R2','Cab is eligible because it was after 21:00 or marked as an airport transfer.',.96)
         if not tm: return Outcome('NEEDS_INFO','R2','Cab time is missing and airport transfer is not documented.',.95)

@@ -8,6 +8,7 @@ def test_policy_retrieval_returns_ranked_policy_passages():
 
 def test_llm_is_explicitly_optional_when_api_key_missing(monkeypatch):
     monkeypatch.delenv("OPENAI_API_KEY", raising=False)
+    monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
     result = assess_with_llm(
         {"category":"MEAL"}, [{"id":"R1","text":"Meals capped at INR 800"}],
         "APPROVE", "Within cap"
