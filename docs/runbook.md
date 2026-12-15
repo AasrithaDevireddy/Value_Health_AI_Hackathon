@@ -1,22 +1,31 @@
 # Runbook
 
-## PostgreSQL (recommended)
-1. Copy `.env.example` to `.env`; set a strong local `POSTGRES_PASSWORD` and optional `OPENROUTER_API_KEY`.
-2. `docker compose up --build -d`
-3. In a second terminal: `docker compose exec api python scripts/generate_data.py --claims 2500 --history 250000`
-4. `docker compose exec api python scripts/load_data.py`
-5. `docker compose exec api python scripts/evaluate.py`
-6. `docker compose exec api python scripts/predict_test.py`
-7. `docker compose exec api python scripts/validate_submission.py`
-8. Open `http://localhost:8000/` and `/docs`.
+## Start
+Use the README PowerShell commands. The dashboard is at `/`; API docs are at `/docs`.
 
-CI also starts PostgreSQL 16 and runs `scripts/postgres_smoke.py` to verify schema creation, JSONB persistence, grouped meal aggregation, duplicate lookup and the unique duplicate index. The local build environment used for this ZIP did not have Docker/PostgreSQL available, so run this workflow on GitHub Actions before claiming a local PostgreSQL runtime test.\n\n## SQLite fallback
-`pip install -r requirements.txt`; `python scripts/generate_data.py`; `python scripts/load_data.py`; `uvicorn app.main:app --reload`.
+## OCR setup (Windows)
+Image and scanned-PDF OCR requires the Tesseract OCR engine in addition to Python packages. Install the Windows Tesseract binary, then set `TESSERACT_CMD` in your terminal to its executable path if it is not on PATH. Example: `$env:TESSERACT_CMD="C:\Program Files\Tesseract-OCR\tesseract.exe"`. Restart Uvicorn after changing it. Text-based PDFs do not need Tesseract.
 
-## Troubleshooting
-- Docker unavailable: install/start Docker Desktop or use SQLite fallback.
-- PostgreSQL connection failure: wait for `db` health check; verify `.env` password matches Compose.
-- Embedding retrieval says `lexical_fallback`: allow network access for the first model download and inspect installed `sentence-transformers` dependencies.
-- LLM disabled: set `OPENROUTER_API_KEY` in local `.env`; free route availability and rate limits are controlled by provider.
-- OCR unavailable: install Tesseract and ensure executable is on PATH.
-- CI: GitHub Actions installs Tesseract, installs pinned dependencies and runs `pytest -q`.
+## Upload troubleshooting
+Use a clear, upright image; accepted formats are PDF, PNG, JPG, WEBP and TXT, max 10 MB and 20 PDF pages. A successful upload may still have missing fields: OCR is best-effort. The UI lists extracted fields and warnings. Verify vendor, invoice, date and total manually. Business purpose is not inferred from a receipt and must be entered by the reviewer.
+
+## Reset local data
+Stop Uvicorn, back up `runtime/expense_checker.db`, then remove it to create a clean local database on next start. Re-run data generation and load scripts as needed.
+
+## PostgreSQL startup
+
+```powershell
+docker compose up --build -d
+docker compose ps
+docker compose logs -f api
+```
+
+For a local PostgreSQL instance, set `DB_TYPE=postgresql` and `DATABASE_URL`, then run `python scripts/load_data.py`.
+
+## SQLite to PostgreSQL migration
+
+```powershell
+python scripts/migrate_sqlite_to_postgresql.py --sqlite-path runtime/expense_checker.db --database-url $env:DATABASE_URL
+```
+
+Append `--truncate` for a clean target. Verify counts with `/dashboard/stats`, `/claims` and direct SQL before switching traffic.

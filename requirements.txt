@@ -16,9 +16,4 @@ sentence-transformers==3.3.1
 numpy==2.2.1
 openai==1.59.7
 python-dotenv==1.0.1
-
-# PostgreSQL primary database driver
-psycopg[binary]==3.2.3
-
-# Evaluation visualizations
-matplotlib==3.10.0
+psycopg[binary]==3.2.9
