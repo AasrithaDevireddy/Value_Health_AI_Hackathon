@@ -17,3 +17,5 @@ numpy==2.2.1
 openai==1.59.7
 python-dotenv==1.0.1
 psycopg[binary]==3.2.9
+
+matplotlib==3.11.2
