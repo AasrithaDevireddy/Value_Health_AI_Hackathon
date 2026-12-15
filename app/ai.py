@@ -158,11 +158,10 @@ def ask_policy(question: str) -> dict:
             "retrieved": retrieved,
             "llm_enabled": False,
         }
-    from openai import OpenAI
-    client = OpenAI(api_key=os.environ["OPENAI_API_KEY"])
+    client = _llm_client()
     context = "\n".join(f"{p['id']}: {p['text']}" for p in retrieved)
     response = client.chat.completions.create(
-        model=os.getenv("OPENAI_MODEL", "gpt-4.1-mini"),
+        model=_llm_model(),
         temperature=0,
         messages=[
             {"role":"system","content":"Answer only from the supplied expense reimbursement policy passages. If the passages do not answer, say so. Cite rule IDs."},

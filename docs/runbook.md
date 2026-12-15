@@ -11,3 +11,21 @@ Use a clear, upright image; accepted formats are PDF, PNG, JPG, WEBP and TXT, ma
 
 ## Reset local data
 Stop Uvicorn, back up `runtime/expense_checker.db`, then remove it to create a clean local database on next start. Re-run data generation and load scripts as needed.
+
+## PostgreSQL startup
+
+```powershell
+docker compose up --build -d
+docker compose ps
+docker compose logs -f api
+```
+
+For a local PostgreSQL instance, set `DB_TYPE=postgresql` and `DATABASE_URL`, then run `python scripts/load_data.py`.
+
+## SQLite to PostgreSQL migration
+
+```powershell
+python scripts/migrate_sqlite_to_postgresql.py --sqlite-path runtime/expense_checker.db --database-url $env:DATABASE_URL
+```
+
+Append `--truncate` for a clean target. Verify counts with `/dashboard/stats`, `/claims` and direct SQL before switching traffic.

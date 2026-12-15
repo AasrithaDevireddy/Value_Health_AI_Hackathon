@@ -2,6 +2,44 @@
 
 A local expense-review prototype with a web dashboard, receipt OCR, semantic retrieval-augmented generation (RAG) over numbered reimbursement policies, optional OpenAI LLM assessment, deterministic financial controls, audit history, SQLite persistence, synthetic datasets and automated tests.
 
+## Database selection
+
+ClaimWise supports one active database per application instance:
+
+- `DB_TYPE=sqlite` (default for local runs) with `SQLITE_PATH=runtime/expense_checker.db`
+- `DB_TYPE=postgresql` with `DATABASE_URL=postgresql://user:password@host:5432/database`
+
+PostgreSQL 16 is the default for Docker Compose. SQLite remains fully supported and is not rewritten or removed. The application never writes to both databases in parallel.
+
+```powershell
+# SQLite
+$env:DB_TYPE="sqlite"
+$env:SQLITE_PATH="runtime/expense_checker.db"
+python scripts/load_data.py
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+
+# PostgreSQL
+$env:DB_TYPE="postgresql"
+$env:DATABASE_URL="postgresql://claimwise:claimwise@127.0.0.1:5432/claimwise"
+python scripts/load_data.py
+python -m uvicorn app.main:app --host 127.0.0.1 --port 8000
+```
+
+```powershell
+docker compose up --build -d
+docker compose logs -f api
+```
+
+### SQLite to PostgreSQL migration
+
+```powershell
+$env:DATABASE_URL="postgresql://claimwise:claimwise@127.0.0.1:5432/claimwise"
+python scripts/migrate_sqlite_to_postgresql.py --sqlite-path runtime/expense_checker.db --database-url $env:DATABASE_URL
+python scripts/load_data.py --db-type postgresql --database-url $env:DATABASE_URL
+```
+
+Use `--truncate` to clear target application tables before migration. The script migrates claims, decisions, audit logs and historical claims, including IDs and timestamps, and resets PostgreSQL sequences.
+
 > **Important:** all generated records and vendor names are fictional. This is a hackathon prototype, not a financial or tax compliance product. Review extracted fields before submission. Policy passages are retrieved using sentence-transformer embeddings. When `OPENAI_API_KEY` is configured, an LLM produces a grounded advisory explanation. The LLM is not allowed to authorize payment: deterministic Python/SQL controls remain the final decision authority. Without an API key, semantic RAG still works and LLM assessment is explicitly shown as not configured.
 
 ## Quick start (Windows PowerShell)
